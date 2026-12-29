@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Her Special Day</title>
+<title>RORYYY'S Day 💖</title>
 <meta name="claude:search" content="A birthday surprise website with a countdown, a gift to open, a typed letter, photo memories, a video message and wishes. Soft pink and plum romantic style.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Amiri&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Amiri&family=Pacifico&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#2a1a30;--glow:#8d6277;--ink:#fbe9ee;--pink:#f2a9c4;--card:#ffffff14;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);box-sizing:border-box}
 *{box-sizing:border-box;margin:0}html,body{height:100%}
@@ -27,20 +27,21 @@ button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var
 .video video{width:100%;height:100%;object-fit:contain}
 .fly{position:fixed;bottom:-30px;color:var(--pink);opacity:.45;pointer-events:none;animation:up linear forwards}@keyframes up{to{transform:translateY(-110vh)}}
 #music{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:3;padding:6px 14px}
+.name{font-family:Pacifico,cursive;font-style:normal;font-weight:400;color:var(--pink);line-height:1.6}
 </style></head><body>
 
 <section id="s0" class="on">
-<h1>Her Special Day<br><span style="font-size:.65em">is Coming</span></h1>
+<h1><span class="name">RORYYY'S Day</span> 💖<br><span style="font-size:.55em">is Coming</span></h1>
 <p dir="rtl">في حد يوم ميلاده قرّب… استني شوية ♥</p>
 <div class="clock"><div><b id="d">00</b><small>Days</small></div><div><b id="h">00</b><small>Hours</small></div><div><b id="m">00</b><small>Minutes</small></div><div><b id="sec">00</b><small>Seconds</small></div></div>
 <button id="open" hidden onclick="go(1)">Open your gift</button>
 </section>
 <section id="s1"><p>You’ve got a surprise</p><button id="gift" aria-label="Open the gift" onclick="play();go(2)">🎁</button><p>Tap to open</p></section>
-<section id="s2"><h1>Your<br>Special Day</h1><p>Created with love, just for you</p><button onclick="go(3)">Read my letter</button></section>
+<section id="s2"><h1><span class="name">RORYYY'S Day</span> 💖</h1><p>Created with love, just for you</p><button onclick="go(3)">Read my letter</button></section>
 <section id="s3"><h1>Happy Birthday</h1><div class="card" id="letter" dir="auto"></div><button id="toMem" hidden onclick="go(4)">Our memories</button></section>
 <section id="s4"><h1>Our Memories</h1><p>Every moment captured in love</p><div class="grid" id="grid"></div><button onclick="go(5)">Watch video</button></section>
 <section id="s5"><h1>A Moment For You</h1><p>A special video message</p><div class="video" id="vbox">🎬 الفيديو هيتحط هنا</div><button onclick="go(6)">Birthday wishes</button></section>
-<section id="s6"><div class="card" dir="rtl" id="wish"></div><button onclick="go(7)">See more</button></section>
+<section id="s6"><div class="card" dir="auto" id="wish"></div><button onclick="go(7)">See more</button></section>
 <section id="s7"><h1 id="end" style="min-height:1.4em"></h1><p class="card" dir="rtl">شكراً إنك جزء من حياتي ♥
 يا رب الهدية الصغيرة دي تخلي يومك أحلى.
 بتاعك للأبد</p><button onclick="location.reload()">Replay from start</button></section>
@@ -64,7 +65,7 @@ Thank you for being you, for every smile, every moment, and every little detail 
 Enjoy your day . howa el mafrood tkoni btkr2i el massage de wana m3aki fe 3ed meladek f lw dh m7sl4 akedd fe moseba 7slt 5aletna nel8eh
 
 Ba7ebek awy ya ro7y, w inshallah kol 3eed melad leeki ne3eesho sawa w neb2a dayman ma3 ba3d. ❤️🎂`,
- wish:"Birthday Wishes\n\nأتمنالك السعادة وراحة البال، وأيام مليانة ضحك، وأحلام بتتحقق واحد ورا التاني ♥"
+ wish:"Birthday Wishes\n\nFuck you 🖕🏼\nOmk sa7btyy"
 };
 const $=id=>document.getElementById(id), song=new Audio(CONFIG.music);song.loop=true;song.onerror=()=>$("music").hidden=true;
 function play(){if(CONFIG.music){$("music").hidden=false;song.play().catch(()=>{})}}
